@@ -1,7 +1,0 @@
-include<stdio>
-int main()
-{
-	int s="Lenovo-2";
-	printf("Second version of Lenovo");
-	return 0;
-}	
